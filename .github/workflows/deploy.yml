@@ -1,0 +1,27 @@
+name: Deploy Golden Snake
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'supabase/**'
+      - '.github/workflows/deploy.yml'
+permissions:
+  contents: read
+concurrency:
+  group: golden-snake-production
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Verify deployment credentials
+        run: test -n "$SUPABASE_ACCESS_TOKEN" || { echo 'Configure SUPABASE_ACCESS_TOKEN in repository secrets'; exit 1; }
+      - name: Deploy game
+        run: supabase functions deploy golden-snake --project-ref ukjvptiwlmdcxlbyjoux --no-verify-jwt
