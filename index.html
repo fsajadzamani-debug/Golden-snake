@@ -5,8 +5,27 @@
 :root{color-scheme:dark;--bg:#100f0e;--gold:#e5c27a;--gold2:#a78643;--line:#4e412e;--soft:#b6a48b;--panel:#1b1916;--ink:#f4ead4}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#3e2c14 0%,#14120f 43%,#0d0d0d 80%);color:var(--ink);font-family:Tahoma,Arial,sans-serif;min-height:100vh}main{max-width:620px;margin:auto;padding:17px 14px 28px}.brand{text-align:center;margin:10px auto 16px}.brand b{font:800 25px Georgia,serif;letter-spacing:4px;color:var(--gold);text-shadow:0 0 23px #ae7f342a}.brand small{display:block;color:#a38b64;letter-spacing:2px;font:10px Georgia;margin-top:8px}.panel{background:linear-gradient(150deg,#252018,#151411);border:1px solid #554225;border-radius:20px;padding:20px;box-shadow:0 20px 50px #0005}h2{font-size:21px;margin:6px 0 7px;text-align:center}p.desc{text-align:center;font-size:13px;color:var(--soft);line-height:2}.field{display:block;margin:15px 0 7px;color:var(--gold);font-size:13px}input{font-family:inherit;width:100%;padding:14px;border:1px solid #66512e;border-radius:12px;background:#110f0d;color:#fff;font-size:16px;outline:none}input:focus{border-color:var(--gold)}button{font-family:inherit;cursor:pointer;border:none;touch-action:manipulation}.primary{width:100%;border-radius:13px;background:linear-gradient(110deg,#f5d894,#b98d43);color:#211708;padding:14px;font-weight:bold;font-size:16px;box-shadow:0 6px 24px #c8963c24}.primary:disabled{opacity:.42;cursor:not-allowed}.secondary{width:100%;background:#27221a;color:var(--gold);border:1px solid #6c5632;padding:13px;border-radius:12px;font-weight:bold}.divider{display:flex;align-items:center;gap:12px;color:#8b7b63;margin:21px 0;font-size:12px}.divider:before,.divider:after{content:'';height:1px;background:#55452b;flex:1}.hidden{display:none!important}.helper{color:#8f836d;font-size:12px;text-align:center;margin:14px 0 0;line-height:1.9}.topline{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.room{background:#211c15;border:1px solid #65502d;border-radius:99px;color:var(--gold);padding:9px 13px;font-size:12px;letter-spacing:2px}.tiny{color:#b4a286;background:none;border:0;text-decoration:underline;font-size:12px}.players{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0}.player{border:1px solid #55452b;border-radius:13px;padding:10px;background:#201c16;min-height:74px}.player.active{border-color:#e4b75b;box-shadow:0 0 18px #efb95b20}.player .nm{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.player .stat{font-size:12px;color:#c5ab7d;margin-top:8px}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-left:7px;vertical-align:-1px}.dot.gold{background:linear-gradient(135deg,#fff1ad,#bf821d);box-shadow:0 0 8px #f6bc45}.dot.silver{background:linear-gradient(135deg,#fff,#a0a4ad);box-shadow:0 0 7px #cbd4df}.turn{padding:9px;margin-bottom:9px;border-radius:11px;text-align:center;border:1px solid #453721;background:#211b14;font-size:13px;color:#f1d89f;min-height:38px}.boardbox{position:relative;padding:4px;background:linear-gradient(145deg,#ab8643,#3a2a12,#ab8643);border-radius:12px;box-shadow:0 10px 30px #0009}.board{position:relative;display:grid;grid-template-columns:repeat(10,1fr);aspect-ratio:1;gap:2px;background:#3e3020;border-radius:7px;overflow:hidden}.cell{position:relative;min-width:0;background:#29241c;color:#bda77c;border:0;text-align:right;padding:3px 4px;line-height:1;font-size:clamp(9px,2.4vw,14px);border-radius:2px}.cell.alt{background:#4b3b24;color:#e3c88e}.cell.special{background:#725328;color:#fff0bd}.cell.snake{background:#3a3128}.cell.finish{background:#97722c;color:white;font-weight:bold}.cell .mini{position:absolute;bottom:2px;left:2px;opacity:.63;font-size:8px}#paths{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;filter:drop-shadow(0 1px 2px #000b)}#markers{position:absolute;inset:0;pointer-events:none;z-index:3}.marker{position:absolute;transform:translate(-50%,-50%);width:clamp(13px,3.8vw,22px);height:clamp(13px,3.8vw,22px);border-radius:100%;border:2px solid #fff9d6;display:grid;place-items:center;box-shadow:0 2px 6px #000;font-size:9px;color:#2c2313;font-weight:bold;transition:left .7s ease,top .7s ease}.marker.m1{background:linear-gradient(135deg,#ffe4a0,#bc852f)}.marker.m2{background:linear-gradient(135deg,#fff,#99a1aa);border-color:#dbe5e9}.ctrl{background:#211c15;border:1px solid #58482c;border-radius:17px;margin-top:12px;padding:13px}.controlrow{display:flex;align-items:center;gap:13px}.dice{font-size:55px;line-height:1;color:#e8c780;min-width:63px;text-align:center;filter:drop-shadow(0 4px 8px #000)}.dice.spin{animation:roll .5s ease-in-out}@keyframes roll{0%{transform:rotate(0) scale(1)}50%{transform:rotate(300deg) scale(1.25)}100%{transform:rotate(360deg) scale(1)}}.actions{flex:1}.actions .primary{padding:12px}.last{font-size:11px;margin-top:7px;color:#bca77e;text-align:center;min-height:16px}.invite{display:flex;gap:7px;margin-top:10px}.invite .secondary{font-size:12px;flex:1;padding:10px}.foot{font-size:11px;line-height:1.9;text-align:center;color:#8c7c61;padding-top:15px}.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);width:min(90%,420px);padding:13px;border-radius:12px;background:#3b2b15;border:1px solid #b68b49;color:#fff;box-shadow:0 5px 35px #000a;z-index:10;text-align:center;font-size:13px}.overlay{position:fixed;inset:0;background:#000b;z-index:20;display:flex;align-items:center;justify-content:center;padding:20px}.modal{width:min(100%,390px);border:1px solid #c29b5b;border-radius:23px;background:radial-gradient(circle at 50% 0%,#493419,#1b1712 67%);padding:24px;text-align:center;box-shadow:0 20px 90px #000}.modal .symbol{font-size:45px}.modal h2{color:#f5d697}.modal p{color:#cdbb9c;line-height:2;font-size:14px}.modal .secondary{margin-top:9px}.note{font-size:11px;color:#a08f73;margin-top:10px;line-height:1.8}
 @media(min-width:650px){main{padding-top:27px}.cell{font-size:14px}}
+
+.manageTop{max-width:620px;margin:-3px auto 12px;display:flex;justify-content:center}.manageTop button{font-size:12px;background:#282116;border:1px solid #68502c;border-radius:20px;color:#d9b66f;padding:9px 16px}
+#taskModalImage{display:block;width:auto;max-width:100%;max-height:250px;object-fit:contain;margin:10px auto;border-radius:12px;border:1px solid #685233}
+#adminOverlay{align-items:center;padding:12px;z-index:30}
+.adminPanel{width:min(100%,620px);max-height:95vh;overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(140deg,#2c2317,#100f0e);padding:17px;border-radius:17px;border:1px solid #b78a45;box-shadow:0 12px 70px #000b}
+.adminHead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.adminHead h2{margin:0;color:#e5c27a;font-size:17px}
+.adminExit{border:1px solid #76562a;border-radius:8px;color:#e4c185;background:#211a13;padding:8px 13px;font-size:18px}
+.adminGrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;direction:ltr;margin:13px 0}
+.adminGrid button{border:1px solid #615033;border-radius:6px;color:#bfae8a;background:#29241c;padding:8px 0;font-size:11px;min-width:0}
+.adminGrid button.filled{background:#806025;color:#fff4d5}.adminGrid button.chosen{outline:2px solid #fff3bb;outline-offset:1px}
+.adminPanel textarea{width:100%;border:1px solid #66512e;border-radius:12px;resize:vertical;min-height:100px;padding:12px;background:#120f0c;color:#fff;font-size:14px;line-height:1.9;font-family:inherit}
+.adminPanel .rowbuttons{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.adminPanel .rowbuttons button{font-size:13px;padding:11px 6px}
+.adminPanel #adminImage{font-size:12px;padding:12px}
+.adminPanel #adminPreview{max-width:100%;max-height:180px;display:block;margin:10px auto;border-radius:11px}
+.adminSep{border:0;border-top:1px solid #544229;margin:16px 0}
+.adminPanel .helper{margin:7px 0}
 </style></head>
 <body><main><div class="brand"><b>GOLDEN SNAKE</b><small>PRIVATE TWO PLAYER GAME</small></div>
+<div class="manageTop"><button id="manageOpen" type="button">⚙ مدیریت فعالیت ۱۰۰ خانه (مخصوص مدیر)</button></div>
 <section id="lobby" class="panel"><h2>🐍 مار و پله طلایی</h2><p class="desc">دو گوشی، یک اتاق خصوصی، یک رقابت واقعی!<br>با نام دلخواه وارد شوید؛ ثبت‌نام لازم نیست.</p>
 <label class="field" for="name">نام شما</label><input id="name" maxlength="25" placeholder="نام بازیکن" autocomplete="nickname">
 <button class="primary" id="create" style="margin-top:15px">✦ ساخت اتاق جدید</button>
@@ -22,7 +41,23 @@
 <div class="invite"><button id="share" class="secondary">🔗 ارسال دعوت</button><button id="copy" class="secondary">📋 کپی کد</button><button id="reset" class="secondary">↻ شروع دوباره</button></div></div>
 <div class="foot">خانه‌ها را لمس کنید تا کارت ژست دونفره نمادین آن خانه نمایش داده شود. هر فعالیت اختیاری و قابل رد کردن است.</div></section></main>
 <div id="toast" class="toast hidden" role="status"></div>
-<div id="overlay" class="overlay hidden"><div class="modal"><div id="modalSymbol" class="symbol">✦</div><h2 id="modalTitle"></h2><p id="modalText"></p><button id="closeModal" class="primary">ادامه بازی</button><div class="note">همه کارت‌ها اختیاری‌اند و می‌توان آن‌ها را رد کرد.</div></div></div>
+<div id="overlay" class="overlay hidden"><div class="modal"><div id="modalSymbol" class="symbol">✦</div><h2 id="modalTitle"></h2><p id="modalText"></p><img id="taskModalImage" class="hidden" alt="تصویر فعالیت"><button id="closeModal" class="primary">ادامه بازی</button><div class="note">همه کارت‌ها اختیاری‌اند و می‌توان آن‌ها را رد کرد.</div></div></div>
+<div id="adminOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-label="مدیریت فعالیت خانه‌ها"><div class="adminPanel">
+<div class="adminHead"><h2>⚙ مدیریت فعالیت ۱۰۰ خانه</h2><button class="adminExit" id="adminClose" type="button">✕</button></div>
+<div id="adminAuth"><p class="desc">این بخش فقط برای مدیر بازی است. رمز مخصوص مدیر را وارد کنید.</p>
+<input id="ownerPassword" type="password" maxlength="100" placeholder="رمز اختصاصی مدیریت" autocomplete="off">
+<button class="primary" id="adminLogin" style="margin-top:11px">ورود به مدیریت</button></div>
+<div id="adminBody" class="hidden"><p class="helper" id="adminCount">خانه‌ها در حال بارگذاری...</p><div class="adminGrid" id="adminGrid"></div>
+<label class="field">خانه شماره <strong id="adminNumber">۱</strong></label>
+<textarea id="adminTask" maxlength="1500" placeholder="فعالیت این خانه را خودتان بنویسید. خانه‌های خالی بدون فعالیت می‌مانند."></textarea>
+<label class="field">تصویر دلخواه این خانه (اختیاری)</label><input id="adminImage" type="file" accept="image/png,image/jpeg,image/webp,image/*">
+<img id="adminPreview" class="hidden" alt="پیش‌نمایش تصویر خانه">
+<div class="rowbuttons"><button class="primary" id="adminSave">ذخیره این خانه</button><button class="secondary" id="adminClear">پاک کردن خانه</button></div>
+<button class="secondary" id="adminRemoveImage">حذف تصویر این خانه</button>
+<hr class="adminSep"><label class="field">تغییر رمز مدیر</label>
+<input id="adminNewPassword" type="password" maxlength="80" placeholder="رمز جدید، حداقل ۱۰ کاراکتر">
+<button class="secondary" id="adminChangePassword" style="margin-top:8px">ثبت رمز جدید</button>
+<p class="helper">ویرایش‌ها در سرور ذخیره می‌شوند و برای هر دو بازیکن نمایش داده خواهند شد. رمز مدیریت را در اختیار بازیکن دوم قرار ندهید.</p></div></div></div>
 <script>
 (function(){
 'use strict';
@@ -53,8 +88,29 @@ $('roll').disabled=busy||!me||!ready||!!s.winner;$('reset').style.display=s.play
 var faces=['⚀','⚁','⚂','⚃','⚄','⚅'];$('dice').textContent=s.last_roll?faces[s.last_roll-1]:'⚀';
 $('last').textContent=s.last_roll?'تاس '+s.last_roll+(s.jump_kind==='ladder'?' • نردبان 🪜':s.jump_kind==='snake'?' • مار 🐍':''):'تاس آماده است';
 markers();lastVersion=s.version}
-function showCard(n){var p=poses[(n-1)%poses.length];$('modalSymbol').textContent=n===100?'🏆':'✦';$('modalTitle').textContent='خانه '+n+' • پوزیشن '+n;$('modalText').textContent='کارت نمادین «'+p+'» — یک ژست دونفره اختیاری. برای این خانه می‌توانید ژست را انتخاب کنید یا رد شوید.';$('overlay').classList.remove('hidden')}
-function closeCard(){$('overlay').classList.add('hidden')}
+
+var cardRequest=0;
+const GS_API="https://ukjvptiwlmdcxlbyjoux.supabase.co/functions/v1/golden-snake";
+async function requestApi(body){
+ const res=await fetch(GS_API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+ let data;try{data=await res.json()}catch{throw Error("پاسخ سرور قابل خواندن نیست")}
+ if(!res.ok)throw Error(data.error||"ارتباط با سرور برقرار نشد");
+ return data;
+}
+function showCard(n){
+ const stamp=++cardRequest;
+ $('modalSymbol').textContent='✦';$('modalTitle').textContent='فعالیت خانه '+n;
+ $('modalText').textContent='در حال دریافت فعالیت...';$('taskModalImage').classList.add('hidden');
+ $('overlay').classList.remove('hidden');
+ if(!session){$('modalText').textContent='برای دیدن فعالیت، ابتدا وارد بازی شوید.';return}
+ requestApi({action:"task_get",code:session.code,token:session.token,house:n}).then(function(data){
+  if(stamp!==cardRequest)return;
+  var task=data.task||{};
+  $('modalText').textContent=task.task_text||'برای این خانه هنوز فعالیتی ثبت نشده است.';
+  if(task.image_data){$('taskModalImage').src=task.image_data;$('taskModalImage').classList.remove('hidden')}
+ }).catch(function(e){if(stamp===cardRequest)$('modalText').textContent='دریافت فعالیت ممکن نشد: '+e.message});
+}
+function closeCard(){cardRequest++;$('overlay').classList.add('hidden')}
 function randomCode(){var chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',a=new Uint8Array(8);crypto.getRandomValues(a);return Array.from(a,function(x){return chars[x%chars.length]}).join('')}
 function token(){return crypto.randomUUID().replace(/-/g,'')+crypto.randomUUID().replace(/-/g,'')}
 async function call(action,code,tok,name){var res=await fetch('https://ukjvptiwlmdcxlbyjoux.supabase.co/functions/v1/golden-snake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:action,code:code,token:tok,name:name||null})});var data=await res.json().catch(function(){return {error:'ارتباط با سرور برقرار نشد'}});if(!res.ok)throw Error(data.error||'خطای سرور');return data}
@@ -62,13 +118,95 @@ async function start(action){if(busy)return;var name=$('name').value.trim(),code
 async function refresh(){if(!session||busy)return;try{var s=await call('state',session.code,session.token);if(s.version!==lastVersion)render(s)}catch(e){if(e.message.indexOf('دسترسی')>=0||e.message.indexOf('پیدا نشد')>=0){localStorage.removeItem('gs_session');session=null;clearInterval(timer);$('game').classList.add('hidden');$('lobby').classList.remove('hidden')}else toast('ارتباط با سرور قطع شده؛ تلاش دوباره...')}}
 function startPoll(){clearInterval(timer);timer=setInterval(refresh,2600)}
 async function action(a){if(busy||!session)return;busy=true;$('roll').disabled=true;try{var s=await call(a,session.code,session.token);render(s);if(a==='roll'){var d=$('dice');d.classList.remove('spin');void d.offsetWidth;d.classList.add('spin');setTimeout(function(){if(s.jump_kind)toast(s.jump_kind==='ladder'?'🪜 از نردبان بالا رفتی!':'🐍 مار شما را پایین برد!');if(s.winner)showWinner(s);else if(s.last_to>0)showCard(s.last_to)},590)}else toast('بازی از اول شروع شد')}catch(e){toast(e.message)}finally{busy=false;if(state)render(state)}}
-function showWinner(s){$('modalSymbol').textContent='🏆';$('modalTitle').textContent='پایان بازی';$('modalText').textContent=(s.winner===1?s.host_name:s.guest_name)+' برنده مار و پله طلایی شد!';$('overlay').classList.remove('hidden')}
-async function share(){if(!session)return;var link=location.origin+location.pathname+'?room='+session.code;try{if(navigator.share){await navigator.share({title:'GOLDEN SNAKE',text:'بیا مار و پله بازی کنیم! کد اتاق: '+session.code,url:link})}else if(navigator.clipboard){await navigator.clipboard.writeText(link);toast('لینک دعوت کپی شد')}else prompt('لینک دعوت:',link)}catch(e){}}
+function showWinner(s){cardRequest++;$('taskModalImage').classList.add('hidden');$('modalSymbol').textContent='🏆';$('modalTitle').textContent='پایان بازی';$('modalText').textContent=(s.winner===1?s.host_name:s.guest_name)+' برنده مار و پله طلایی شد!';$('overlay').classList.remove('hidden')}
+async function share(){if(!session)return;var link='https://fsajadzamani-debug.github.io/Golden-snake/?room='+session.code;if(window.NativeBridge){window.NativeBridge.share('بیا مار و پله طلایی بازی کنیم! کد اتاق: '+session.code+'\n'+link);return}try{if(navigator.share){await navigator.share({title:'GOLDEN SNAKE',text:'بیا مار و پله بازی کنیم! کد اتاق: '+session.code,url:link})}else if(navigator.clipboard){await navigator.clipboard.writeText(link);toast('لینک دعوت کپی شد')}else prompt('لینک دعوت:',link)}catch(e){}}
 $('create').addEventListener('click',function(){start('create')});$('join').addEventListener('click',function(){start('join')});$('roll').addEventListener('click',function(){action('roll')});$('share').addEventListener('click',share);
-$('copy').addEventListener('click',async function(){if(!session)return;try{await navigator.clipboard.writeText(session.code);toast('کد اتاق کپی شد')}catch(e){prompt('کد اتاق:',session.code)}});
+$('copy').addEventListener('click',async function(){if(!session)return;try{if(window.NativeBridge){window.NativeBridge.copy(session.code)}else{await navigator.clipboard.writeText(session.code)}toast('کد اتاق کپی شد')}catch(e){prompt('کد اتاق:',session.code)}});
 $('roomCode').addEventListener('click',function(){$('copy').click()});$('reset').addEventListener('click',function(){if(confirm('بازی برای هر دو بازیکن از ابتدا شروع شود؟'))action('reset')});
-$('leave').addEventListener('click',function(){if(!confirm('از این گوشی خارج شوی؟ ورود مجدد به همین جایگاه بدون توکن قبلی ممکن نیست.'))return;localStorage.removeItem('gs_session');session=null;clearInterval(timer);location.href=location.pathname});
+$('leave').addEventListener('click',function(){if(!confirm('از این گوشی خارج شوی؟ ورود مجدد به همین جایگاه بدون توکن قبلی ممکن نیست.'))return;localStorage.removeItem('gs_session');session=null;clearInterval(timer);$('game').classList.add('hidden');$('lobby').classList.remove('hidden');$('joinCode').value=''});
 $('closeModal').addEventListener('click',closeCard);$('overlay').addEventListener('click',function(e){if(e.target===$('overlay'))closeCard()});
+
+let ownerSecret="",adminHouse=1,adminImageData=null,adminChosenRequest=0;
+function previewAdmin(){const p=$('adminPreview');if(adminImageData){p.src=adminImageData;p.classList.remove('hidden')}else{p.removeAttribute('src');p.classList.add('hidden')}}
+function openAdmin(){$('adminOverlay').classList.remove('hidden');if(ownerSecret){$('adminAuth').classList.add('hidden');$('adminBody').classList.remove('hidden');refreshAdminGrid()}else{$('adminAuth').classList.remove('hidden');$('adminBody').classList.add('hidden')}}
+function closeAdmin(){$('adminOverlay').classList.add('hidden')}
+async function adminLogin(){
+ const password=$('ownerPassword').value.trim();if(!password){toast('رمز مدیریت را وارد کنید');return}
+ $('adminLogin').disabled=true;
+ try{await requestApi({action:"admin_check",password});ownerSecret=password;$('ownerPassword').value='';$('adminAuth').classList.add('hidden');$('adminBody').classList.remove('hidden');await refreshAdminGrid();await selectAdminHouse(1)}
+ catch(e){toast(e.message)}finally{$('adminLogin').disabled=false}
+}
+async function refreshAdminGrid(){
+ if(!ownerSecret)return;
+ try{
+  const result=await requestApi({action:"admin_list",password:ownerSecret}),rows=result.tasks||[];
+  const saved=new Set(rows.filter(function(r){return (r.task_text||'').trim().length>0}).map(function(r){return Number(r.house)}));
+  $('adminCount').textContent='فعالیت ثبت‌شده: '+saved.size+' خانه از ۱۰۰ خانه';
+  const grid=$('adminGrid');grid.textContent='';
+  for(let n=1;n<=100;n++){let b=document.createElement('button');b.type='button';b.textContent=n;
+   b.className=(saved.has(n)?'filled ':'')+(n===adminHouse?'chosen':'');
+   b.addEventListener('click',function(){selectAdminHouse(n)});grid.appendChild(b)}
+ }catch(e){toast('بارگذاری خانه‌ها: '+e.message)}
+}
+async function selectAdminHouse(n){
+ adminHouse=n;const serial=++adminChosenRequest;
+ $('adminNumber').textContent=n;$('adminTask').value='';adminImageData=null;previewAdmin();
+ Array.from($('adminGrid').children).forEach(function(b,i){b.classList.toggle('chosen',i+1===n)});
+ try{
+  const data=await requestApi({action:"admin_get",password:ownerSecret,house:n});
+  if(serial!==adminChosenRequest)return;
+  $('adminTask').value=data.task?.task_text||'';
+  adminImageData=data.task?.image_data||null;previewAdmin();
+ }catch(e){toast(e.message)}
+}
+async function saveAdminHouse(){
+ if(!ownerSecret)return;const house=adminHouse;
+ $('adminSave').disabled=true;
+ try{
+  await requestApi({action:"admin_save",password:ownerSecret,house,task_text:$('adminTask').value,image_data:adminImageData});
+  toast('فعالیت خانه '+house+' ذخیره شد');await refreshAdminGrid();
+ }catch(e){toast(e.message)}finally{$('adminSave').disabled=false}
+}
+async function convertAdminImage(file){
+ if(!file)return null;
+ if(file.size>15*1024*1024)throw Error('تصویر بزرگ‌تر از ۱۵ مگابایت است');
+ const img=await new Promise(function(resolve,reject){
+  const u=URL.createObjectURL(file),el=new Image();
+  el.onload=function(){URL.revokeObjectURL(u);resolve(el)};
+  el.onerror=function(){URL.revokeObjectURL(u);reject(Error('تصویر قابل خواندن نیست'))};
+  el.src=u;
+ });
+ let side=640,quality=0.65;
+ for(let attempt=0;attempt<5;attempt++){
+  const factor=Math.min(1,side/Math.max(img.naturalWidth,img.naturalHeight));
+  const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(img.naturalWidth*factor));canvas.height=Math.max(1,Math.round(img.naturalHeight*factor));
+  const ctx=canvas.getContext('2d');ctx.drawImage(img,0,0,canvas.width,canvas.height);
+  const out=canvas.toDataURL('image/webp',quality);
+  if(out.length<=220000)return out;
+  side=Math.round(side*0.75);quality=Math.max(.35,quality-.1);
+ }
+ throw Error('تصویر باید کوچک‌تر باشد');
+}
+$('adminImage').addEventListener('change',async function(){
+ const file=this.files&&this.files[0];if(!file)return;
+ try{adminImageData=await convertAdminImage(file);previewAdmin();toast('تصویر آماده ذخیره است')}
+ catch(e){toast(e.message)}
+ finally{this.value=''}
+});
+$('manageOpen').addEventListener('click',openAdmin);
+$('adminClose').addEventListener('click',closeAdmin);
+$('adminLogin').addEventListener('click',adminLogin);
+$('ownerPassword').addEventListener('keydown',function(e){if(e.key==='Enter')adminLogin()});
+$('adminSave').addEventListener('click',saveAdminHouse);
+$('adminClear').addEventListener('click',function(){if(!confirm('متن و تصویر خانه '+adminHouse+' پاک شود؟'))return;$('adminTask').value='';adminImageData=null;previewAdmin();saveAdminHouse()});
+$('adminRemoveImage').addEventListener('click',function(){adminImageData=null;previewAdmin();toast('تصویر حذف شد؛ برای اعمال نهایی ذخیره کنید')});
+$('adminChangePassword').addEventListener('click',async function(){
+ const next=$('adminNewPassword').value;if(next.length<10){toast('رمز جدید باید حداقل ۱۰ کاراکتر باشد');return}
+ try{const x=await requestApi({action:'admin_change',password:ownerSecret,new_password:next});if(!x.ok)throw Error('تغییر رمز انجام نشد');ownerSecret=next;$('adminNewPassword').value='';toast('رمز مدیریت تغییر کرد')}
+ catch(e){toast(e.message)}
+});
+window.GS_handleBack=function(){if(!$('adminOverlay').classList.contains('hidden')){closeAdmin();return true}if(!$('overlay').classList.contains('hidden')){closeCard();return true}return false};
+
 makeBoard();
 if(session&&session.code&&session.token){call('state',session.code,session.token).then(function(s){render(s);startPoll()}).catch(function(){session=null;localStorage.removeItem('gs_session')})}
 })();
